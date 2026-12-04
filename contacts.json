@@ -1,0 +1,141 @@
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 1
+Enter name: Priya
+Enter phone number: 9787083411
+Enter email: sospriya@gmail.com
+Contact added successfully!
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 1
+Enter name: Natchatra
+Enter phone number: 9600750009
+Enter email: natchatraharini@gmail.com
+Contact added successfully!
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 2
+
+--- Contact List ---
+
+Contact 1
+Name: Priya
+Phone: 9787083411
+Email: sospriya@gmail.com
+
+Contact 2
+Name: Natchatra
+Phone: 9600750009
+Email: natchatraharini@gmail.com
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 3
+Enter name to search: natchatra
+
+Contact Found!
+Name: Natchatra
+Phone: 9600750009
+Email: natchatraharini@gmail.com
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 4
+Enter name to edit: Natchatra
+Contact Found!
+Enter new name: Natchatra Harini
+Enter new phone number: 9600750009
+Enter new email: ^C
+Contact updated successfully!
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 2
+
+--- Contact List ---
+
+Contact 1
+Name: Priya
+Phone: 9787083411
+Email: sospriya@gmail.com
+
+Contact 2
+Name: Natchatra Harini
+Phone: 9600750009
+Email: 
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 5
+Enter name to delete: Natchatra
+Contact Found: Natchatra Harini
+Confirm deletion? (yes/no): yes
+Contact deleted successfully!
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 2
+
+--- Contact List ---
+
+Contact 1
+Name: Priya
+Phone: 9787083411
+Email: sospriya@gmail.com
+
+====== CONTACT BOOK ======
+1. Add Contact
+2. List Contacts
+3. Search Contact
+4. Edit Contact
+5. Delete Contact
+6. Exit
+Enter your choice: 6
+Thank you for using Contact Book!
+
+
+** Process exited - Return Code: 0 **
+
